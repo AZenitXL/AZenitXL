@@ -14,10 +14,34 @@
   <a href="https://github.com/AZenitXL/Legomindstorm-EV3-Python-car"><img src="./assets/ev3.svg" width="32%" alt="Auto LEGO EV3 in Python"></a>
   <a href="https://github.com/AZenitXL/spring_constant"><img src="./assets/molla.svg" width="32%" alt="Costante elastica in C++"></a>
 </p>
+<p align="center">
+  <a href="https://github.com/AZenitXL/metodi-computazionali-gas-serra/blob/main/notebooks/01_problema1_co2.ipynb"><img src="./assets/gas-serra.svg" width="32%" alt="Gas serra in Python. Apri il notebook su CO₂, atmosfera e oceano."></a>
+  <a href="https://github.com/AZenitXL/metodi-computazionali-gas-serra/blob/main/notebooks/02_problema2_fibre.ipynb"><img src="./assets/fibre-muscolari.svg" width="32%" alt="Fibre muscolari in Python. Apri il notebook sul modello di Morris–Lecar."></a>
+</p>
 
 - **Biliardo** · La mia risposta breve alla domanda «in che buca va?» dura [20 slide](https://github.com/AZenitXL/Billiard/blob/main/docs/Berlino.pdf).
 - **Auto LEGO** · Tre motori, un controller PS4 e la modalità Sport. Il clacson era scientificamente indispensabile.
 - **Molla** · In palestra faccio serie da dieci. In laboratorio pure, ma poi mi chiedono anche il test del χ².
+- **[Gas serra](https://github.com/AZenitXL/metodi-computazionali-gas-serra/blob/main/notebooks/01_problema1_co2.ipynb)** · Le emissioni iniziano a calare. La CO₂ in atmosfera ha ricevuto il messaggio?
+- **[Fibre muscolari](https://github.com/AZenitXL/metodi-computazionali-gas-serra/blob/main/notebooks/02_problema2_fibre.ipynb)** · Oggi alleno le gambe in Python. Aumento il potenziale iniziale di 0,1 mV e guardo cosa succede.
+
+<details>
+<summary>🌍 <b>Se le emissioni raggiungono il picco nel 2100, quando lo raggiunge la CO₂ in atmosfera?</b></summary>
+
+**Circa 214 anni dopo**, nella mia simulazione. La CO₂ continua ad accumularsi finché le emissioni superano quanto l’oceano assorbe. Il massimo arriva intorno al 2314, quando i due flussi si bilanciano.
+
+Le date dipendono dallo scenario simulato. [Guarda le curve](https://github.com/AZenitXL/metodi-computazionali-gas-serra/blob/main/results/figura_8_20.png) · [Sfoglia le slide](https://github.com/AZenitXL/metodi-computazionali-gas-serra/blob/main/presentazione/CO2-e-combustibili-fossili.pdf)
+
+</details>
+
+<details>
+<summary>⚡ <b>Due fibre partono da −14 e −13,9 mV. Quale delle due supera 0 mV?</b></summary>
+
+**Solo la seconda**, nella variante `sech` del modello di Morris–Lecar. La prima arriva a −5,73 mV, la seconda a +24,52 mV. Bastano 0,1 mV di differenza all’inizio per separare i due picchi di oltre 30 mV.
+
+Con la formula del libro per il tempo di apertura dei canali del potassio, entrambe restano sotto zero. [Confronta le due simulazioni](https://github.com/AZenitXL/metodi-computazionali-gas-serra/blob/main/results/figura_8_23.png)
+
+</details>
 
 ## 🎱 In che buca va?
 
